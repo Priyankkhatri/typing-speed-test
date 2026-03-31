@@ -1,29 +1,38 @@
-# 04-Typing-Speed-Test
+<h1 align="center">04 Typing Speed Test 🚀</h1>
 
-Welcome to **04-Typing-Speed-Test**! This project belongs to my collection of independent works. 
+<p align="center">
+  <a href="https://typing-tester-game.netlify.app" target="_blank">
+    <img src="https://img.shields.io/badge/Live%20Demo-Click%20Here-brightgreen?style=for-the-badge&logo=netlify" alt="Live Demo">
+  </a>
+</p>
 
-### 🚀 Features
-- Professional and clean user interface.
-- Responsive design for all devices.
-- Interactive user experience.
+## 📝 Project Overview
+This project is an independent work that showcases a professional and interactive user experience. It's built with high standards of web development and is part of my professional portfolio.
 
-### 🛠️ Tech Stack
-- HTML5 / CSS3 / JavaScript
-- Modern web development practices.
+## ✨ Key Features
+- ⚡ **Highly Responsive**: Optimized for all devices and screen sizes.
+- 🎨 **Clean UI**: Modern and aesthetically pleasing design.
+- 🛠️ **Seamless Interaction**: Smooth transitions and interactive elements.
+- 🔗 **Functional Logic**: Robust implementation of core project goals.
 
-### 📸 Screenshots
-*(Screenshots coming soon)*
+## 🛠️ Built With
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
 
-### ⚙️ Installation
-1. Clone the repository:
+## 🚀 Getting Started
+To get this project up and running locally, follow these simple steps:
+
+1. **Clone the repo**
    ```bash
    git clone https://github.com/Priyankkhatri/typing-speed-test.git
    ```
-2. Open `index.html` in your browser to view the project.
+2. **Open the project**
+   Simply open `index.html` in your preferred browser.
 
-### 👨‍💻 Author
+## 👨‍💻 Author
 **Priyank Khatri**
-- GitHub: [@PriyankKhatri](https://github.com/Priyankkhatri)
+[GitHub Profile](https://github.com/Priyankkhatri)
 
 ---
-*Built with passion as part of my professional portfolio.*
+<p align="center">Made with ❤️ for a better web experience.</p>
